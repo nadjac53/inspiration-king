@@ -1,6 +1,56 @@
 {
-  "update_time": "2026-12-20T01:25:31.729253+00:00",
+  "update_time": "2026-12-20T07:04:37.099679+00:00",
   "source": "抖音热榜",
-  "hotspots": [],
-  "error": "数据获取失败，请稍后重试"
+  "hotspots": [
+    {
+      "title": "考研数学结束",
+      "hot_value": "1184.5万",
+      "url": "https://www.douyin.com/search/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%BB%93%E6%9D%9F"
+    },
+    {
+      "title": "湖人114:106战胜掘金",
+      "hot_value": "1182万",
+      "url": "https://www.douyin.com/search/%E6%B9%96%E4%BA%BA114%3A106%E6%88%98%E8%83%9C%E6%8E%98%E9%87%91"
+    },
+    {
+      "title": "六张网培育经济新动能",
+      "hot_value": "1160.2万",
+      "url": "https://www.douyin.com/search/%E5%85%AD%E5%BC%A0%E7%BD%91%E5%9F%B9%E8%82%B2%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD"
+    },
+    {
+      "title": "全网沦陷雪中悍刀行",
+      "hot_value": "1127.7万",
+      "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E6%B2%A6%E9%99%B7%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C"
+    },
+    {
+      "title": "澳门回归祖国27周年",
+      "hot_value": "1057.1万",
+      "url": "https://www.douyin.com/search/%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%92%E7%A5%96%E5%9B%BD27%E5%91%A8%E5%B9%B4"
+    },
+    {
+      "title": "晴西湖雨西湖又见雪西湖",
+      "hot_value": "1054.4万",
+      "url": "https://www.douyin.com/search/%E6%99%B4%E8%A5%BF%E6%B9%96%E9%9B%A8%E8%A5%BF%E6%B9%96%E5%8F%88%E8%A7%81%E9%9B%AA%E8%A5%BF%E6%B9%96"
+    },
+    {
+      "title": "跨年烟花去哪看",
+      "hot_value": "938.2万",
+      "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E5%8E%BB%E5%93%AA%E7%9C%8B"
+    },
+    {
+      "title": "弗拉格48分率独行侠大胜公牛",
+      "hot_value": "934.8万",
+      "url": "https://www.douyin.com/search/%E5%BC%97%E6%8B%89%E6%A0%BC48%E5%88%86%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E5%A4%A7%E8%83%9C%E5%85%AC%E7%89%9B"
+    },
+    {
+      "title": "吴宜泽6:5希金斯晋级决赛",
+      "hot_value": "929.6万",
+      "url": "https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6%3A5%E5%B8%8C%E9%87%91%E6%96%AF%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B"
+    },
+    {
+      "title": "抖音落日合唱派对宁波场直播",
+      "hot_value": "928.5万",
+      "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E8%90%BD%E6%97%A5%E5%90%88%E5%94%B1%E6%B4%BE%E5%AF%B9%E5%AE%81%E6%B3%A2%E5%9C%BA%E7%9B%B4%E6%92%AD"
+    }
+  ]
 }
