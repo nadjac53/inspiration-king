@@ -1,6 +1,56 @@
 {
-  "update_time": "2026-12-24T12:47:02.606281+00:00",
+  "update_time": "2026-12-24T19:26:29.653402+00:00",
   "source": "抖音热榜",
-  "hotspots": [],
-  "error": "数据获取失败，请稍后重试"
+  "hotspots": [
+    {
+      "title": "人民日报：“经济寒冬论”是流感病毒",
+      "hot_value": "1109.9万",
+      "url": "https://www.douyin.com/search/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E2%80%9C%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E2%80%9D%E6%98%AF%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92"
+    },
+    {
+      "title": "俄乌节日停火正式启动",
+      "hot_value": "1109.8万",
+      "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8"
+    },
+    {
+      "title": "2026年这些纪录被刷新",
+      "hot_value": "1106.6万",
+      "url": "https://www.douyin.com/search/2026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0"
+    },
+    {
+      "title": "北民大四学生回应高速救火",
+      "hot_value": "1102.9万",
+      "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB"
+    },
+    {
+      "title": "浙BA苍南81:77再胜宁波晋级",
+      "hot_value": "1043.6万",
+      "url": "https://www.douyin.com/search/%E6%B5%99BA%E8%8B%8D%E5%8D%9781%3A77%E5%86%8D%E8%83%9C%E5%AE%81%E6%B3%A2%E6%99%8B%E7%BA%A7"
+    },
+    {
+      "title": "喜欢的从来不是穿搭而是感觉",
+      "hot_value": "1035.9万",
+      "url": "https://www.douyin.com/search/%E5%96%9C%E6%AC%A2%E7%9A%84%E4%BB%8E%E6%9D%A5%E4%B8%8D%E6%98%AF%E7%A9%BF%E6%90%AD%E8%80%8C%E6%98%AF%E6%84%9F%E8%A7%89"
+    },
+    {
+      "title": "让AI给你写一封信",
+      "hot_value": "926.5万",
+      "url": "https://www.douyin.com/search/%E8%AE%A9AI%E7%BB%99%E4%BD%A0%E5%86%99%E4%B8%80%E5%B0%81%E4%BF%A1"
+    },
+    {
+      "title": "我再也不愿见你在27年疲惫",
+      "hot_value": "925.8万",
+      "url": "https://www.douyin.com/search/%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB"
+    },
+    {
+      "title": "我的年度大小事",
+      "hot_value": "924.4万",
+      "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%B0%8F%E4%BA%8B"
+    },
+    {
+      "title": "一颗赤子心去看更大的世界",
+      "hot_value": "913.7万",
+      "url": "https://www.douyin.com/search/%E4%B8%80%E9%A2%97%E8%B5%A4%E5%AD%90%E5%BF%83%E5%8E%BB%E7%9C%8B%E6%9B%B4%E5%A4%A7%E7%9A%84%E4%B8%96%E7%95%8C"
+    }
+  ]
 }
